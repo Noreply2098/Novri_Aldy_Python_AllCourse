@@ -1,0 +1,274 @@
+{
+  "konversi": {
+    "C1": {
+      "tipe": "rentang",
+      "satuan": "tahun",
+      "aturan": [
+        {
+          "min": 0,
+          "max": 25,
+          "skor": 3
+        },
+        {
+          "min": 25,
+          "max": 50,
+          "skor": 1
+        },
+        {
+          "min": 50,
+          "max": 60,
+          "skor": 2
+        },
+        {
+          "min": 60,
+          "max": 70,
+          "skor": 4
+        },
+        {
+          "min": 70,
+          "max": null,
+          "skor": 5
+        }
+      ]
+    },
+    "C2": {
+      "tipe": "kategori",
+      "aturan": [
+        {
+          "kategori": "Tidak bekerja",
+          "skor": 5
+        },
+        {
+          "kategori": "Pekerja informal",
+          "skor": 4
+        },
+        {
+          "kategori": "Buruh",
+          "skor": 3
+        },
+        {
+          "kategori": "Karyawan tetap",
+          "skor": 2
+        },
+        {
+          "kategori": "Pengusaha mapan",
+          "skor": 1
+        }
+      ]
+    },
+    "C3": {
+      "tipe": "rentang",
+      "satuan": "Rp/bulan",
+      "aturan": [
+        {
+          "min": 0,
+          "max": 1000000,
+          "skor": 1
+        },
+        {
+          "min": 1000000,
+          "max": 2000000,
+          "skor": 2
+        },
+        {
+          "min": 2000000,
+          "max": 3000000,
+          "skor": 3
+        },
+        {
+          "min": 3000000,
+          "max": 5000000,
+          "skor": 4
+        },
+        {
+          "min": 5000000,
+          "max": null,
+          "skor": 5
+        }
+      ]
+    },
+    "C4": {
+      "tipe": "rentang",
+      "satuan": "orang",
+      "aturan": [
+        {
+          "min": 0,
+          "max": 1,
+          "skor": 1
+        },
+        {
+          "min": 1,
+          "max": 2,
+          "skor": 2
+        },
+        {
+          "min": 2,
+          "max": 3,
+          "skor": 3
+        },
+        {
+          "min": 3,
+          "max": 5,
+          "skor": 4
+        },
+        {
+          "min": 5,
+          "max": null,
+          "skor": 5
+        }
+      ]
+    },
+    "C5": {
+      "tipe": "kategori",
+      "aturan": [
+        {
+          "kategori": "Cerai mati",
+          "skor": 5
+        },
+        {
+          "kategori": "Cerai hidup",
+          "skor": 4
+        },
+        {
+          "kategori": "Kawin",
+          "skor": 3
+        },
+        {
+          "kategori": "Belum kawin",
+          "skor": 2
+        }
+      ]
+    },
+    "C6": {
+      "tipe": "rentang",
+      "satuan": "desil 1-10",
+      "aturan": [
+        {
+          "min": 1,
+          "max": 3,
+          "skor": 1
+        },
+        {
+          "min": 3,
+          "max": 5,
+          "skor": 2
+        },
+        {
+          "min": 5,
+          "max": 7,
+          "skor": 3
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "skor": 4
+        },
+        {
+          "min": 9,
+          "max": 11,
+          "skor": 5
+        }
+      ]
+    },
+    "C7": {
+      "tipe": "kategori",
+      "aturan": [
+        {
+          "kategori": "Tidak layak",
+          "skor": 5
+        },
+        {
+          "kategori": "Kurang layak",
+          "skor": 4
+        },
+        {
+          "kategori": "Sederhana",
+          "skor": 3
+        },
+        {
+          "kategori": "Layak",
+          "skor": 2
+        },
+        {
+          "kategori": "Sangat layak",
+          "skor": 1
+        }
+      ]
+    },
+    "C8": {
+      "tipe": "kategori",
+      "aturan": [
+        {
+          "kategori": "Tidak sekolah",
+          "skor": 5
+        },
+        {
+          "kategori": "SD",
+          "skor": 4
+        },
+        {
+          "kategori": "SMP",
+          "skor": 3
+        },
+        {
+          "kategori": "SMA/SMK",
+          "skor": 2
+        },
+        {
+          "kategori": "Perguruan tinggi",
+          "skor": 1
+        }
+      ]
+    },
+    "C9": {
+      "tipe": "kategori",
+      "aturan": [
+        {
+          "kategori": "Tidak ada",
+          "skor": 1
+        },
+        {
+          "kategori": "Ringan",
+          "skor": 2
+        },
+        {
+          "kategori": "Sedang",
+          "skor": 3
+        },
+        {
+          "kategori": "Berat",
+          "skor": 4
+        },
+        {
+          "kategori": "Sangat berat (butuh pendamping)",
+          "skor": 5
+        }
+      ]
+    },
+    "C10": {
+      "tipe": "kategori",
+      "aturan": [
+        {
+          "kategori": "Tidak memiliki aset",
+          "skor": 1
+        },
+        {
+          "kategori": "Aset kecil (alat kerja/ternak kecil)",
+          "skor": 2
+        },
+        {
+          "kategori": "Sepeda motor",
+          "skor": 3
+        },
+        {
+          "kategori": "Tanah/lahan kecil",
+          "skor": 4
+        },
+        {
+          "kategori": "Mobil atau aset besar",
+          "skor": 5
+        }
+      ]
+    }
+  }
+}

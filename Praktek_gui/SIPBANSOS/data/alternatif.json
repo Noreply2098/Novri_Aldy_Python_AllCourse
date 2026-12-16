@@ -1,0 +1,684 @@
+{
+  "alternatif": [
+    {
+      "id": "A001",
+      "nama": "Ani Saputra",
+      "nilai": {
+        "C1": 56,
+        "C2": "Pekerja informal",
+        "C3": 1000000,
+        "C4": 0,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "SMP",
+        "C9": "Tidak ada",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A002",
+      "nama": "Iwan Hidayat",
+      "nilai": {
+        "C1": 31,
+        "C2": "Pekerja informal",
+        "C3": 650000,
+        "C4": 0,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "SD",
+        "C9": "Ringan",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A003",
+      "nama": "Rosmini Wijaya",
+      "nilai": {
+        "C1": 105,
+        "C2": "Pekerja informal",
+        "C3": 1650000,
+        "C4": 0,
+        "C5": "Belum kawin",
+        "C6": 4,
+        "C7": "Layak",
+        "C8": "SMP",
+        "C9": "Tidak ada",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A004",
+      "nama": "Yanto Santoso",
+      "nilai": {
+        "C1": 55,
+        "C2": "Karyawan tetap",
+        "C3": 2350000,
+        "C4": 7,
+        "C5": "Belum kawin",
+        "C6": 7,
+        "C7": "Layak",
+        "C8": "SMP",
+        "C9": "Ringan",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A005",
+      "nama": "Halimah Saragih",
+      "nilai": {
+        "C1": 32,
+        "C2": "Pekerja informal",
+        "C3": 2200000,
+        "C4": 6,
+        "C5": "Cerai hidup",
+        "C6": 3,
+        "C7": "Tidak layak",
+        "C8": "Tidak sekolah",
+        "C9": "Tidak ada",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A006",
+      "nama": "Kartini Rahayu",
+      "nilai": {
+        "C1": 28,
+        "C2": "Buruh",
+        "C3": 400000,
+        "C4": 2,
+        "C5": "Cerai mati",
+        "C6": 3,
+        "C7": "Tidak layak",
+        "C8": "Tidak sekolah",
+        "C9": "Berat",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A007",
+      "nama": "Rudi Saragih",
+      "nilai": {
+        "C1": 53,
+        "C2": "Tidak bekerja",
+        "C3": 100000,
+        "C4": 4,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Kurang layak",
+        "C8": "Tidak sekolah",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A008",
+      "nama": "Lestari Sembiring",
+      "nilai": {
+        "C1": 47,
+        "C2": "Pengusaha mapan",
+        "C3": 6400000,
+        "C4": 6,
+        "C5": "Cerai hidup",
+        "C6": 9,
+        "C7": "Layak",
+        "C8": "Perguruan tinggi",
+        "C9": "Ringan",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A009",
+      "nama": "Kartini Kurniawan",
+      "nilai": {
+        "C1": 98,
+        "C2": "Buruh",
+        "C3": 2750000,
+        "C4": 3,
+        "C5": "Belum kawin",
+        "C6": 3,
+        "C7": "Kurang layak",
+        "C8": "Tidak sekolah",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A010",
+      "nama": "Eko Pratama",
+      "nilai": {
+        "C1": 45,
+        "C2": "Karyawan tetap",
+        "C3": 7500000,
+        "C4": 2,
+        "C5": "Cerai mati",
+        "C6": 7,
+        "C7": "Sederhana",
+        "C8": "SMP",
+        "C9": "Sedang",
+        "C10": "Mobil atau aset besar"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A011",
+      "nama": "Tono Saragih",
+      "nilai": {
+        "C1": 26,
+        "C2": "Tidak bekerja",
+        "C3": 950000,
+        "C4": 1,
+        "C5": "Cerai hidup",
+        "C6": 3,
+        "C7": "Tidak layak",
+        "C8": "SD",
+        "C9": "Ringan",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A012",
+      "nama": "Hadi Santoso",
+      "nilai": {
+        "C1": 18,
+        "C2": "Tidak bekerja",
+        "C3": 900000,
+        "C4": 1,
+        "C5": "Cerai hidup",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "Tidak sekolah",
+        "C9": "Sedang",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A013",
+      "nama": "Indah Wijaya",
+      "nilai": {
+        "C1": 56,
+        "C2": "Pekerja informal",
+        "C3": 350000,
+        "C4": 0,
+        "C5": "Belum kawin",
+        "C6": 1,
+        "C7": "Tidak layak",
+        "C8": "Tidak sekolah",
+        "C9": "Tidak ada",
+        "C10": "Aset kecil (alat kerja/ternak kecil)"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A014",
+      "nama": "Mariani Lubis",
+      "nilai": {
+        "C1": 60,
+        "C2": "Tidak bekerja",
+        "C3": 50000,
+        "C4": 1,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "Tidak sekolah",
+        "C9": "Berat",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A015",
+      "nama": "Dedi Sitorus",
+      "nilai": {
+        "C1": 62,
+        "C2": "Buruh",
+        "C3": 700000,
+        "C4": 5,
+        "C5": "Belum kawin",
+        "C6": 3,
+        "C7": "Sederhana",
+        "C8": "SMP",
+        "C9": "Ringan",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A016",
+      "nama": "Ujang Simanjuntak",
+      "nilai": {
+        "C1": 75,
+        "C2": "Karyawan tetap",
+        "C3": 2300000,
+        "C4": 5,
+        "C5": "Cerai hidup",
+        "C6": 4,
+        "C7": "Sederhana",
+        "C8": "SD",
+        "C9": "Tidak ada",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A017",
+      "nama": "Rosmini Santoso",
+      "nilai": {
+        "C1": 18,
+        "C2": "Buruh",
+        "C3": 1850000,
+        "C4": 0,
+        "C5": "Cerai mati",
+        "C6": 4,
+        "C7": "Tidak layak",
+        "C8": "SD",
+        "C9": "Berat",
+        "C10": "Aset kecil (alat kerja/ternak kecil)"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A018",
+      "nama": "Indah Sitorus",
+      "nilai": {
+        "C1": 74,
+        "C2": "Pengusaha mapan",
+        "C3": 6250000,
+        "C4": 2,
+        "C5": "Cerai mati",
+        "C6": 10,
+        "C7": "Sangat layak",
+        "C8": "Perguruan tinggi",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Mobil atau aset besar"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A019",
+      "nama": "Rudi Lestari",
+      "nilai": {
+        "C1": 56,
+        "C2": "Karyawan tetap",
+        "C3": 1750000,
+        "C4": 0,
+        "C5": "Belum kawin",
+        "C6": 4,
+        "C7": "Layak",
+        "C8": "SMP",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A020",
+      "nama": "Indah Purba",
+      "nilai": {
+        "C1": 96,
+        "C2": "Buruh",
+        "C3": 2100000,
+        "C4": 2,
+        "C5": "Belum kawin",
+        "C6": 8,
+        "C7": "Layak",
+        "C8": "SMP",
+        "C9": "Berat",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A021",
+      "nama": "Hadi Purba",
+      "nilai": {
+        "C1": 50,
+        "C2": "Pekerja informal",
+        "C3": 1550000,
+        "C4": 3,
+        "C5": "Cerai hidup",
+        "C6": 3,
+        "C7": "Tidak layak",
+        "C8": "Tidak sekolah",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A022",
+      "nama": "Yuni Simanjuntak",
+      "nilai": {
+        "C1": 67,
+        "C2": "Pekerja informal",
+        "C3": 750000,
+        "C4": 0,
+        "C5": "Cerai hidup",
+        "C6": 3,
+        "C7": "Sederhana",
+        "C8": "Tidak sekolah",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A023",
+      "nama": "Siti Saragih",
+      "nilai": {
+        "C1": 22,
+        "C2": "Pengusaha mapan",
+        "C3": 4800000,
+        "C4": 4,
+        "C5": "Kawin",
+        "C6": 10,
+        "C7": "Sangat layak",
+        "C8": "Perguruan tinggi",
+        "C9": "Tidak ada",
+        "C10": "Mobil atau aset besar"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A024",
+      "nama": "Iwan Kurniawan",
+      "nilai": {
+        "C1": 26,
+        "C2": "Pekerja informal",
+        "C3": 4600000,
+        "C4": 3,
+        "C5": "Cerai mati",
+        "C6": 6,
+        "C7": "Kurang layak",
+        "C8": "SD",
+        "C9": "Tidak ada",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A025",
+      "nama": "Siti Lestari",
+      "nilai": {
+        "C1": 50,
+        "C2": "Tidak bekerja",
+        "C3": 1950000,
+        "C4": 5,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "SMP",
+        "C9": "Ringan",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A026",
+      "nama": "Hadi Tarigan",
+      "nilai": {
+        "C1": 31,
+        "C2": "Pekerja informal",
+        "C3": 1500000,
+        "C4": 1,
+        "C5": "Cerai mati",
+        "C6": 2,
+        "C7": "Kurang layak",
+        "C8": "Tidak sekolah",
+        "C9": "Ringan",
+        "C10": "Aset kecil (alat kerja/ternak kecil)"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A027",
+      "nama": "Lestari Sembiring",
+      "nilai": {
+        "C1": 38,
+        "C2": "Tidak bekerja",
+        "C3": 400000,
+        "C4": 1,
+        "C5": "Kawin",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "SMP",
+        "C9": "Sedang",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A028",
+      "nama": "Joko Harahap",
+      "nilai": {
+        "C1": 65,
+        "C2": "Karyawan tetap",
+        "C3": 3150000,
+        "C4": 4,
+        "C5": "Cerai mati",
+        "C6": 4,
+        "C7": "Sederhana",
+        "C8": "SMP",
+        "C9": "Berat",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A029",
+      "nama": "Rahmat Sembiring",
+      "nilai": {
+        "C1": 58,
+        "C2": "Pekerja informal",
+        "C3": 400000,
+        "C4": 2,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Kurang layak",
+        "C8": "Tidak sekolah",
+        "C9": "Ringan",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A030",
+      "nama": "Asep Hidayat",
+      "nilai": {
+        "C1": 61,
+        "C2": "Pekerja informal",
+        "C3": 800000,
+        "C4": 2,
+        "C5": "Cerai mati",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "SMP",
+        "C9": "Berat",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A031",
+      "nama": "Bambang Setiawan",
+      "nilai": {
+        "C1": 63,
+        "C2": "Karyawan tetap",
+        "C3": 2950000,
+        "C4": 1,
+        "C5": "Kawin",
+        "C6": 6,
+        "C7": "Layak",
+        "C8": "SD",
+        "C9": "Berat",
+        "C10": "Aset kecil (alat kerja/ternak kecil)"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A032",
+      "nama": "Kartini Saragih",
+      "nilai": {
+        "C1": 58,
+        "C2": "Pekerja informal",
+        "C3": 2050000,
+        "C4": 4,
+        "C5": "Kawin",
+        "C6": 5,
+        "C7": "Sederhana",
+        "C8": "SMA/SMK",
+        "C9": "Berat",
+        "C10": "Tanah/lahan kecil"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A033",
+      "nama": "Dewi Santoso",
+      "nilai": {
+        "C1": 29,
+        "C2": "Buruh",
+        "C3": 7400000,
+        "C4": 6,
+        "C5": "Kawin",
+        "C6": 7,
+        "C7": "Layak",
+        "C8": "Perguruan tinggi",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A034",
+      "nama": "Halimah Damanik",
+      "nilai": {
+        "C1": 18,
+        "C2": "Pengusaha mapan",
+        "C3": 2300000,
+        "C4": 5,
+        "C5": "Cerai hidup",
+        "C6": 7,
+        "C7": "Sangat layak",
+        "C8": "Perguruan tinggi",
+        "C9": "Tidak ada",
+        "C10": "Mobil atau aset besar"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A035",
+      "nama": "Bambang Susanti",
+      "nilai": {
+        "C1": 27,
+        "C2": "Tidak bekerja",
+        "C3": 2050000,
+        "C4": 0,
+        "C5": "Belum kawin",
+        "C6": 4,
+        "C7": "Tidak layak",
+        "C8": "SD",
+        "C9": "Tidak ada",
+        "C10": "Tidak memiliki aset"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A036",
+      "nama": "Hendra Purba",
+      "nilai": {
+        "C1": 74,
+        "C2": "Buruh",
+        "C3": 2300000,
+        "C4": 4,
+        "C5": "Kawin",
+        "C6": 2,
+        "C7": "Tidak layak",
+        "C8": "SMP",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Aset kecil (alat kerja/ternak kecil)"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A037",
+      "nama": "Fitri Susanti",
+      "nilai": {
+        "C1": 63,
+        "C2": "Pengusaha mapan",
+        "C3": 3700000,
+        "C4": 2,
+        "C5": "Cerai mati",
+        "C6": 7,
+        "C7": "Sederhana",
+        "C8": "SMA/SMK",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A038",
+      "nama": "Budi Siregar",
+      "nilai": {
+        "C1": 53,
+        "C2": "Pengusaha mapan",
+        "C3": 6850000,
+        "C4": 2,
+        "C5": "Belum kawin",
+        "C6": 7,
+        "C7": "Layak",
+        "C8": "Perguruan tinggi",
+        "C9": "Berat",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A039",
+      "nama": "Rizal Hidayat",
+      "nilai": {
+        "C1": 30,
+        "C2": "Pekerja informal",
+        "C3": 1250000,
+        "C4": 2,
+        "C5": "Belum kawin",
+        "C6": 2,
+        "C7": "Kurang layak",
+        "C8": "Tidak sekolah",
+        "C9": "Ringan",
+        "C10": "Aset kecil (alat kerja/ternak kecil)"
+      },
+      "dummy": true
+    },
+    {
+      "id": "A040",
+      "nama": "Indah Sitorus",
+      "nilai": {
+        "C1": 70,
+        "C2": "Buruh",
+        "C3": 3750000,
+        "C4": 5,
+        "C5": "Cerai hidup",
+        "C6": 6,
+        "C7": "Kurang layak",
+        "C8": "SD",
+        "C9": "Sangat berat (butuh pendamping)",
+        "C10": "Sepeda motor"
+      },
+      "dummy": true
+    }
+  ]
+}

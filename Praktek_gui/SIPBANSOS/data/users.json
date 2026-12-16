@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "nama": "Administrator",
+      "salt": "fa689cfc39e6cfd8756600b03c5b6224",
+      "hash": "07b8deb9cc441e9db858c79c0e9aba4f990ba979bc44a338d247173df81fa7a4",
+      "iterasi": 200000
+    }
+  ]
+}

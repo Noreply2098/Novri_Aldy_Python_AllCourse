@@ -1,0 +1,64 @@
+{
+  "kriteria": [
+    {
+      "kode": "C1",
+      "nama": "Umur",
+      "bobot": 10,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C2",
+      "nama": "Pekerjaan",
+      "bobot": 10,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C3",
+      "nama": "Pendapatan",
+      "bobot": 15,
+      "atribut": "cost"
+    },
+    {
+      "kode": "C4",
+      "nama": "Jumlah Tanggungan",
+      "bobot": 10,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C5",
+      "nama": "Status Perkawinan",
+      "bobot": 5,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C6",
+      "nama": "Desil",
+      "bobot": 15,
+      "atribut": "cost"
+    },
+    {
+      "kode": "C7",
+      "nama": "Kondisi Tempat Tinggal",
+      "bobot": 15,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C8",
+      "nama": "Tingkat Pendidikan",
+      "bobot": 5,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C9",
+      "nama": "Disabilitas",
+      "bobot": 5,
+      "atribut": "benefit"
+    },
+    {
+      "kode": "C10",
+      "nama": "Aset",
+      "bobot": 10,
+      "atribut": "cost"
+    }
+  ]
+}
