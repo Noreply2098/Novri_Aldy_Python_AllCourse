@@ -1,0 +1,48 @@
+2026-12-19 10:58:05,184 ERROR app: Kesalahan tak tertangani di GUI
+Traceback (most recent call last):
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2088, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\core_widget_classes\ctk_base_class.py", line 188, in _update_dimensions_event
+    self._draw(no_color_updates=True)  # faster drawing without color changes
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\ctk_frame.py", line 97, in _draw
+    if not self._canvas.winfo_exists():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FigureCanvasTkAgg' object has no attribute 'winfo_exists'
+2026-12-19 10:58:14,675 ERROR app: Kesalahan tak tertangani di GUI
+Traceback (most recent call last):
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2088, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\core_widget_classes\ctk_base_class.py", line 188, in _update_dimensions_event
+    self._draw(no_color_updates=True)  # faster drawing without color changes
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\ctk_frame.py", line 97, in _draw
+    if not self._canvas.winfo_exists():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FigureCanvasTkAgg' object has no attribute 'winfo_exists'
+2026-12-19 11:02:14,572 ERROR app: Kesalahan tak tertangani di GUI
+Traceback (most recent call last):
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2088, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\core_widget_classes\ctk_base_class.py", line 188, in _update_dimensions_event
+    self._draw(no_color_updates=True)  # faster drawing without color changes
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\ctk_frame.py", line 97, in _draw
+    if not self._canvas.winfo_exists():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FigureCanvasTkAgg' object has no attribute 'winfo_exists'
+2026-12-19 11:06:16,744 ERROR app: Kesalahan tak tertangani di GUI
+Traceback (most recent call last):
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\tkinter\__init__.py", line 2088, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\core_widget_classes\ctk_base_class.py", line 188, in _update_dimensions_event
+    self._draw(no_color_updates=True)  # faster drawing without color changes
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ALDY\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\customtkinter\windows\widgets\ctk_frame.py", line 97, in _draw
+    if not self._canvas.winfo_exists():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FigureCanvasTkAgg' object has no attribute 'winfo_exists'

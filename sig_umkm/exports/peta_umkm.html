@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_4dd997aacdad75b0d340be091af061a8 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+            
+        
+    
+            
+        
+    
+            
+        
+    
+            
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+    <script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css"/>
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:24px;left:12px;z-index:9999;background:#fff;padding:10px 14px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.3);font:12px Segoe UI,Arial,sans-serif;color:#263238"><b>Kategori</b> &middot; 4 lokasi<br><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#D252B9;margin-right:6px'></span>Fashion (2)</div><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#72AF26;margin-right:6px'></span>Jasa (0)</div><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#F69730;margin-right:6px'></span>Kerajinan (0)</div><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#D33D2A;margin-right:6px'></span>Kuliner (1)</div><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#575757;margin-right:6px'></span>Lainnya (0)</div><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#38A9DC;margin-right:6px'></span>Perdagangan (0)</div><div><span style='display:inline-block;width:11px;height:11px;border-radius:50%;background:#728224;margin-right:6px'></span>Pertanian (1)</div></div>
+    
+            <div class="folium-map" id="map_4dd997aacdad75b0d340be091af061a8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_4dd997aacdad75b0d340be091af061a8 = L.map(
+                "map_4dd997aacdad75b0d340be091af061a8",
+                {
+                    center: [2.9833, 99.6167],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_4dd997aacdad75b0d340be091af061a8);
+
+            
+
+        
+    
+            var tile_layer_b7bd8c9dd73adf4659561ebf4049a340 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b7bd8c9dd73adf4659561ebf4049a340.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var tile_layer_5c1ea2061c0d6f9de94a4c0ec1bbf7b5 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u0026copy; OpenStreetMap contributors \u0026copy; CARTO",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            var feature_group_4fcddf13f077962d5b8357873a39be4b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_ffb7907c31c086690829c4f57853ee34 = L.marker(
+                [2.982779, 99.618955],
+                {
+}
+            ).addTo(feature_group_4fcddf13f077962d5b8357873a39be4b);
+        
+    
+            var icon_7cc653142ad62cee5d0c97ae2e6d5cf4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e5a396aec6329b6dcc144c5deabea28 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_24668c6682cafab2b5bb9299bdba571f = $(`<div id="html_24668c6682cafab2b5bb9299bdba571f" style="width: 100.0%; height: 100.0%;"><div style="font-family:Segoe UI,Arial,sans-serif;font-size:13px;min-width:220px"><div style='font-size:15px;font-weight:bold;color:#172B4D'>ijbi</div><span style='background:#D252B9;color:#fff;border-radius:10px;padding:1px 8px;font-size:11px'>Fashion</span><table style='margin-top:6px'><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Pemilik</td><td>kjhohoio</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Alamat</td><td>kjbhvhi</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Wilayah</td><td>Kisaran Barat</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Telepon</td><td>089999999999</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Berdiri</td><td>2007</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Koordinat</td><td>2.982779, 99.618955</td></tr></table><p style='margin:6px 0 0;color:#475569'>keren</p></div></div>`)[0];
+                popup_3e5a396aec6329b6dcc144c5deabea28.setContent(html_24668c6682cafab2b5bb9299bdba571f);
+            
+        
+
+        marker_ffb7907c31c086690829c4f57853ee34.bindPopup(popup_3e5a396aec6329b6dcc144c5deabea28)
+        ;
+
+        
+    
+    
+            marker_ffb7907c31c086690829c4f57853ee34.bindTooltip(
+                `<div>
+                     ijbi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ffb7907c31c086690829c4f57853ee34.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ffb7907c31c086690829c4f57853ee34.setIcon(icon_7cc653142ad62cee5d0c97ae2e6d5cf4);
+            
+    
+            var marker_96153e61c5edb42f023dc2613f02b109 = L.marker(
+                [2.980124, 99.633175],
+                {
+}
+            ).addTo(feature_group_4fcddf13f077962d5b8357873a39be4b);
+        
+    
+            var icon_a34143f01c9e06415ac85ae79ab09132 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_36c13f7c27237a1decb906e128ae8cfc = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_031cf1bb0c8974f80d389c86cef370b1 = $(`<div id="html_031cf1bb0c8974f80d389c86cef370b1" style="width: 100.0%; height: 100.0%;"><div style="font-family:Segoe UI,Arial,sans-serif;font-size:13px;min-width:220px"><div style='font-size:15px;font-weight:bold;color:#172B4D'>oigouiguigou9igiufgiufifiyfi</div><span style='background:#D252B9;color:#fff;border-radius:10px;padding:1px 8px;font-size:11px'>Fashion</span><table style='margin-top:6px'><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Pemilik</td><td>iugfiyyfu</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Alamat</td><td>Jl. kiru</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Wilayah</td><td>Kisaran Timur</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Telepon</td><td>088888888888</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Berdiri</td><td>2026</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Koordinat</td><td>2.980124, 99.633175</td></tr></table><p style='margin:6px 0 0;color:#475569'>sssssss</p></div></div>`)[0];
+                popup_36c13f7c27237a1decb906e128ae8cfc.setContent(html_031cf1bb0c8974f80d389c86cef370b1);
+            
+        
+
+        marker_96153e61c5edb42f023dc2613f02b109.bindPopup(popup_36c13f7c27237a1decb906e128ae8cfc)
+        ;
+
+        
+    
+    
+            marker_96153e61c5edb42f023dc2613f02b109.bindTooltip(
+                `<div>
+                     oigouiguigou9igiufgiufifiyfi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_96153e61c5edb42f023dc2613f02b109.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_96153e61c5edb42f023dc2613f02b109.setIcon(icon_a34143f01c9e06415ac85ae79ab09132);
+            
+    
+            feature_group_4fcddf13f077962d5b8357873a39be4b.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var feature_group_1191022c8dee0a44e5703ecc94bf1ace = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_1191022c8dee0a44e5703ecc94bf1ace.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var feature_group_a2e6fa47c32f61320431116649c01dc8 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_a2e6fa47c32f61320431116649c01dc8.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var feature_group_feb92575edb7abc280c8021a32d74958 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_3ba545ded7492f45c5dcce1a166f4655 = L.marker(
+                [-74.62242734513522, 40.13175252745954],
+                {
+}
+            ).addTo(feature_group_feb92575edb7abc280c8021a32d74958);
+        
+    
+            var icon_1d8e6afa94c1dd7b1360b7ddb1844dcb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b93e1f0aa4aa7e5011e87a94081e9f6a = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_200ee5e06e6ec8356b6823fe3e3c5856 = $(`<div id="html_200ee5e06e6ec8356b6823fe3e3c5856" style="width: 100.0%; height: 100.0%;"><div style="font-family:Segoe UI,Arial,sans-serif;font-size:13px;min-width:220px"><div style='font-size:15px;font-weight:bold;color:#172B4D'>Sidongo</div><span style='background:#D33D2A;color:#fff;border-radius:10px;padding:1px 8px;font-size:11px'>Kuliner</span><table style='margin-top:6px'><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Pemilik</td><td>Asep</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Alamat</td><td>jl. dingin</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Wilayah</td><td>Kisaran Barat</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Telepon</td><td>089999999999</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Berdiri</td><td>2020</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Koordinat</td><td>-74.622427, 40.131753</td></tr></table><p style='margin:6px 0 0;color:#475569'>dasasdads</p></div></div>`)[0];
+                popup_b93e1f0aa4aa7e5011e87a94081e9f6a.setContent(html_200ee5e06e6ec8356b6823fe3e3c5856);
+            
+        
+
+        marker_3ba545ded7492f45c5dcce1a166f4655.bindPopup(popup_b93e1f0aa4aa7e5011e87a94081e9f6a)
+        ;
+
+        
+    
+    
+            marker_3ba545ded7492f45c5dcce1a166f4655.bindTooltip(
+                `<div>
+                     Sidongo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_3ba545ded7492f45c5dcce1a166f4655.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_3ba545ded7492f45c5dcce1a166f4655.setIcon(icon_1d8e6afa94c1dd7b1360b7ddb1844dcb);
+            
+    
+            feature_group_feb92575edb7abc280c8021a32d74958.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var feature_group_6420eb8cce4bd3f0090b0a5d9368bf5b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_6420eb8cce4bd3f0090b0a5d9368bf5b.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var feature_group_16d55e129d13a52e1404cf490845f7aa = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_16d55e129d13a52e1404cf490845f7aa.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var feature_group_c1fd7e68d204c165e0ee6d60646b4d68 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_2ce3205c697e32d3310095ab5dbb1e3f = L.marker(
+                [33.63269776414411, -40.835966916510564],
+                {
+}
+            ).addTo(feature_group_c1fd7e68d204c165e0ee6d60646b4d68);
+        
+    
+            var icon_6ebffbc63ba83f66d0fd4b1b08698401 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e2a39187e067924ec95be0bb14fd4c8 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_2132ac69aa7b8936b03c55ade44c170b = $(`<div id="html_2132ac69aa7b8936b03c55ade44c170b" style="width: 100.0%; height: 100.0%;"><div style="font-family:Segoe UI,Arial,sans-serif;font-size:13px;min-width:220px"><div style='font-size:15px;font-weight:bold;color:#172B4D'>Siapa</div><span style='background:#728224;color:#fff;border-radius:10px;padding:1px 8px;font-size:11px'>Pertanian</span><table style='margin-top:6px'><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Pemilik</td><td>Asep</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Alamat</td><td>jl. ...</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Wilayah</td><td>Kisaran Barat</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Telepon</td><td>087777777777</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Berdiri</td><td>2009</td></tr><tr><td style='color:#64748B;padding-right:8px;vertical-align:top'>Koordinat</td><td>33.632698, -40.835967</td></tr></table></div></div>`)[0];
+                popup_5e2a39187e067924ec95be0bb14fd4c8.setContent(html_2132ac69aa7b8936b03c55ade44c170b);
+            
+        
+
+        marker_2ce3205c697e32d3310095ab5dbb1e3f.bindPopup(popup_5e2a39187e067924ec95be0bb14fd4c8)
+        ;
+
+        
+    
+    
+            marker_2ce3205c697e32d3310095ab5dbb1e3f.bindTooltip(
+                `<div>
+                     Siapa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_2ce3205c697e32d3310095ab5dbb1e3f.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_2ce3205c697e32d3310095ab5dbb1e3f.setIcon(icon_6ebffbc63ba83f66d0fd4b1b08698401);
+            
+    
+            feature_group_c1fd7e68d204c165e0ee6d60646b4d68.addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+            var layer_control_6cfa05af8cf6236ef9ada37dce1b27ed_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_b7bd8c9dd73adf4659561ebf4049a340,
+                    "CARTO Positron (cadangan)" : tile_layer_5c1ea2061c0d6f9de94a4c0ec1bbf7b5,
+                },
+                overlays :  {
+                    "\u003cspan style=\u0027color:#D252B9\u0027\u003e\u0026#9679;\u003c/span\u003e Fashion" : feature_group_4fcddf13f077962d5b8357873a39be4b,
+                    "\u003cspan style=\u0027color:#72AF26\u0027\u003e\u0026#9679;\u003c/span\u003e Jasa" : feature_group_1191022c8dee0a44e5703ecc94bf1ace,
+                    "\u003cspan style=\u0027color:#F69730\u0027\u003e\u0026#9679;\u003c/span\u003e Kerajinan" : feature_group_a2e6fa47c32f61320431116649c01dc8,
+                    "\u003cspan style=\u0027color:#D33D2A\u0027\u003e\u0026#9679;\u003c/span\u003e Kuliner" : feature_group_feb92575edb7abc280c8021a32d74958,
+                    "\u003cspan style=\u0027color:#575757\u0027\u003e\u0026#9679;\u003c/span\u003e Lainnya" : feature_group_6420eb8cce4bd3f0090b0a5d9368bf5b,
+                    "\u003cspan style=\u0027color:#38A9DC\u0027\u003e\u0026#9679;\u003c/span\u003e Perdagangan" : feature_group_16d55e129d13a52e1404cf490845f7aa,
+                    "\u003cspan style=\u0027color:#728224\u0027\u003e\u0026#9679;\u003c/span\u003e Pertanian" : feature_group_c1fd7e68d204c165e0ee6d60646b4d68,
+                },
+            };
+            let layer_control_6cfa05af8cf6236ef9ada37dce1b27ed = L.control.layers(
+                layer_control_6cfa05af8cf6236ef9ada37dce1b27ed_layers.base_layers,
+                layer_control_6cfa05af8cf6236ef9ada37dce1b27ed_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_4dd997aacdad75b0d340be091af061a8);
+
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_4dd997aacdad75b0d340be091af061a8);
+        
+    
+
+            var geocoderOpts_geocoder_1fc62f4ea29d82f988b774bd3085f921 = {
+  "collapsed": true,
+  "position": "topleft",
+  "defaultMarkGeocode": true,
+  "zoom": 11,
+  "provider": "nominatim",
+  "providerOptions": {
+},
+};
+
+            // note: geocoder name should start with lowercase
+            var geocoderName_geocoder_1fc62f4ea29d82f988b774bd3085f921 = geocoderOpts_geocoder_1fc62f4ea29d82f988b774bd3085f921["provider"];
+
+            var customGeocoder_geocoder_1fc62f4ea29d82f988b774bd3085f921 = L.Control.Geocoder[ geocoderName_geocoder_1fc62f4ea29d82f988b774bd3085f921 ](
+                geocoderOpts_geocoder_1fc62f4ea29d82f988b774bd3085f921['providerOptions']
+            );
+            geocoderOpts_geocoder_1fc62f4ea29d82f988b774bd3085f921["geocoder"] = customGeocoder_geocoder_1fc62f4ea29d82f988b774bd3085f921;
+
+            L.Control.geocoder(
+                geocoderOpts_geocoder_1fc62f4ea29d82f988b774bd3085f921
+            ).on('markgeocode', function(e) {
+                var zoom = geocoderOpts_geocoder_1fc62f4ea29d82f988b774bd3085f921['zoom'] || map_4dd997aacdad75b0d340be091af061a8.getZoom();
+                map_4dd997aacdad75b0d340be091af061a8.setView(e.geocode.center, zoom);
+            }).addTo(map_4dd997aacdad75b0d340be091af061a8);
+
+        
+</script>
+</html>
